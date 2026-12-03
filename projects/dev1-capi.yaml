@@ -28,6 +28,8 @@ spec:
       kind: Cluster
     - group: 'addons.kubernetes.vmware.com'
       kind: AddonInstall
+    - group: 'kustomize.config.k8s.io'
+      kind: Kustomization
   # Todo: Implement groups for fine grained access control
   roles:
     - name: observer
