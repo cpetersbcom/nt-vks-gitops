@@ -1,0 +1,11 @@
+apiVersion: cluster.x-k8s.io/v1beta2
+kind: Cluster
+metadata:
+  name: sandbox1
+spec:
+  topology:
+    version: v1.36.4---vmware.2-vkr.3
+    workers:
+      machineDeployments:
+        - class: node-pool
+          name: sandbox1-nodepool
